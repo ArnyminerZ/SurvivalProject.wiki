@@ -1,7 +1,7 @@
 ## Gameplay
 ### Character
-* [Stats](todo)
-* [Inventory](todo)
+* [[Stats|character---stats]]
+* [[Inventory|character---inventory]]
 
 ---
 ## Development
