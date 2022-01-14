@@ -1,3 +1,13 @@
+### Contents
+* [Movement](#movement-)
+  * [Speed](#speed)
+* [Health](#health-)
+* [Stamina](#stamina-)
+  * [Consumption](#consumption)
+
+---
+# Character - Stats
+
 The player has some capabilities that allow him to do actions, move around the game, and give it some "humanity".
 
 # Movement ![Implemented][implemented-badge]
